@@ -1,0 +1,61 @@
+[0.013s] Invoking command in '/home/hawkrige/firefighting_uav_ws/build/fast_lio': AMENT_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hawkrige/firefighting_uav_ws/src/FAST_LIO -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/hawkrige/firefighting_uav_ws/install/fast_lio
+[0.092s] -- The C compiler identification is GNU 11.4.0
+[0.166s] -- The CXX compiler identification is GNU 11.4.0
+[0.176s] -- Detecting C compiler ABI info
+[0.265s] -- Detecting C compiler ABI info - done
+[0.276s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.276s] -- Detecting C compile features
+[0.277s] -- Detecting C compile features - done
+[0.281s] -- Detecting CXX compiler ABI info
+[0.382s] -- Detecting CXX compiler ABI info - done
+[0.392s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.392s] -- Detecting CXX compile features
+[0.393s] -- Detecting CXX compile features - done
+[0.394s] [0mCurrent CPU archtecture: x86_64[0m
+[0.400s] [0mProcesser number:  8[0m
+[0.400s] [0mcore for MP: 3[0m
+[0.859s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found version "3.10.12") 
+[0.862s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.067s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.174s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.213s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.219s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.228s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.242s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.262s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.327s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.330s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.444s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.478s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.536s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.546s] -- Looking for pthread.h
+[1.640s] -- Looking for pthread.h - found
+[1.641s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.738s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.740s] -- Found Threads: TRUE  
+[1.816s] -- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)
+[1.851s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.870s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.899s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.928s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[1.944s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[1.987s] [31mCMake Error at CMakeLists.txt:60 (find_package):
+[1.987s]   By not providing "Findpcl_ros.cmake" in CMAKE_MODULE_PATH this project has
+[1.988s]   asked CMake to find a package configuration file provided by "pcl_ros", but
+[1.988s]   CMake did not find one.
+[1.988s] 
+[1.988s]   Could not find a package configuration file provided by "pcl_ros" with any
+[1.988s]   of the following names:
+[1.988s] 
+[1.988s]     pcl_rosConfig.cmake
+[1.988s]     pcl_ros-config.cmake
+[1.988s] 
+[1.988s]   Add the installation prefix of "pcl_ros" to CMAKE_PREFIX_PATH or set
+[1.989s]   "pcl_ros_DIR" to a directory containing one of the above files.  If
+[1.989s]   "pcl_ros" provides a separate development package or SDK, be sure it has
+[1.989s]   been installed.
+[1.989s] 
+[1.989s] [0m
+[1.989s] -- Configuring incomplete, errors occurred!
+[1.989s] See also "/home/hawkrige/firefighting_uav_ws/build/fast_lio/CMakeFiles/CMakeOutput.log".
+[2.000s] Invoked command in '/home/hawkrige/firefighting_uav_ws/build/fast_lio' returned '1': AMENT_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hawkrige/firefighting_uav_ws/src/FAST_LIO -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/hawkrige/firefighting_uav_ws/install/fast_lio

@@ -1,0 +1,164 @@
+[0.013s] Invoking command in '/home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2': /usr/bin/cmake /home/hawkrige/firefighting_uav_ws/src/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2
+[0.145s] -- The C compiler identification is GNU 11.4.0
+[0.258s] -- The CXX compiler identification is GNU 11.4.0
+[0.270s] -- Detecting C compiler ABI info
+[0.355s] -- Detecting C compiler ABI info - done
+[0.366s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.368s] -- Detecting C compile features
+[0.369s] -- Detecting C compile features - done
+[0.374s] -- Detecting CXX compiler ABI info
+[0.475s] -- Detecting CXX compiler ABI info - done
+[0.483s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.483s] -- Detecting CXX compile features
+[0.484s] -- Detecting CXX compile features - done
+[0.485s] -- livox_ros_driver2 version: 1.2.6
+[0.489s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.665s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.778s] [0mCMake Error: File /home/hawkrige/firefighting_uav_ws/src/livox_ros_driver2/package.xml does not exist.[0m
+[0.778s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/stamp.cmake:24 (configure_file):
+[0.778s]   configure_file Problem configuring file
+[0.778s] Call Stack (most recent call first):
+[0.778s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:73 (stamp)
+[0.778s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[0.778s]   /opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:42 (ament_package_xml)
+[0.778s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[0.778s] 
+[0.778s] [0m
+[0.799s] -- Checking for module 'eigen3'
+[0.813s] --   Found eigen3, version 3.4.0
+[0.846s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[0.846s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.874s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[0.897s] -- Checking for module 'flann'
+[0.912s] --   Found flann, version 1.9.1
+[0.967s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[0.967s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.012s] -- Looking for pthread.h
+[1.105s] -- Looking for pthread.h - found
+[1.105s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.192s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.194s] -- Found Threads: TRUE  
+[1.197s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[1.207s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[1.393s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[1.393s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[1.397s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[1.410s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[1.432s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+[1.459s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[1.560s] -- Found X11: /usr/include   
+[1.561s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.658s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.658s] -- Looking for gethostbyname
+[1.739s] -- Looking for gethostbyname - found
+[1.739s] -- Looking for connect
+[1.822s] -- Looking for connect - found
+[1.822s] -- Looking for remove
+[1.907s] -- Looking for remove - found
+[1.907s] -- Looking for shmat
+[1.993s] -- Looking for shmat - found
+[1.993s] -- Looking for IceConnectionNumber in ICE
+[2.076s] -- Looking for IceConnectionNumber in ICE - found
+[2.173s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+[2.176s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[2.180s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+[2.184s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+[2.255s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[2.261s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+[2.267s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[2.274s] -- Found utf8cpp: /usr/include/utf8cpp  
+[2.362s] -- Checking for module 'libusb-1.0'
+[2.381s] --   Found libusb-1.0, version 1.0.25
+[2.424s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.425s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[2.426s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.497s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[2.497s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.497s] [0m** WARNING ** io features related to pcap will be disabled[0m
+[2.688s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.696s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.703s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.899s] -- Found Qhull version 8.0.2
+[3.075s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.244s] -- looking for PCL_COMMON
+[3.247s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[3.247s] -- looking for PCL_KDTREE
+[3.250s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[3.250s] -- looking for PCL_OCTREE
+[3.251s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[3.252s] -- looking for PCL_SEARCH
+[3.253s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[3.253s] -- looking for PCL_SAMPLE_CONSENSUS
+[3.254s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[3.254s] -- looking for PCL_FILTERS
+[3.256s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[3.256s] -- looking for PCL_2D
+[3.257s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[3.257s] -- looking for PCL_GEOMETRY
+[3.257s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[3.258s] -- looking for PCL_IO
+[3.259s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[3.259s] -- looking for PCL_FEATURES
+[3.261s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[3.261s] -- looking for PCL_ML
+[3.262s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[3.262s] -- looking for PCL_SEGMENTATION
+[3.263s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[3.264s] -- looking for PCL_VISUALIZATION
+[3.265s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[3.265s] -- looking for PCL_SURFACE
+[3.266s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[3.267s] -- looking for PCL_REGISTRATION
+[3.268s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[3.268s] -- looking for PCL_KEYPOINTS
+[3.269s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[3.270s] -- looking for PCL_TRACKING
+[3.271s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[3.271s] -- looking for PCL_RECOGNITION
+[3.272s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[3.272s] -- looking for PCL_STEREO
+[3.273s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[3.274s] -- looking for PCL_APPS
+[3.276s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[3.276s] -- looking for PCL_IN_HAND_SCANNER
+[3.277s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[3.277s] -- looking for PCL_MODELER
+[3.277s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[3.277s] -- looking for PCL_POINT_CLOUD_EDITOR
+[3.278s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[3.278s] -- looking for PCL_OUTOFCORE
+[3.279s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[3.280s] -- looking for PCL_PEOPLE
+[3.281s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[3.282s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  
+[3.284s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[3.326s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.333s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.345s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.364s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.387s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.422s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[3.446s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[3.447s] -- Checking for module 'apr-1'
+[3.450s] --   No package 'apr-1' found
+[3.615s] [0mCMake Error: File /home/hawkrige/firefighting_uav_ws/src/livox_ros_driver2/package.xml does not exist.[0m
+[3.615s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/stamp.cmake:24 (configure_file):
+[3.615s]   configure_file Problem configuring file
+[3.615s] Call Stack (most recent call first):
+[3.615s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:73 (stamp)
+[3.615s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[3.615s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:226 (ament_package_xml)
+[3.615s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[3.615s] 
+[3.615s] [0m
+[3.615s] [31mCMake Error at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:229 (message):
+[3.616s]   Packages installing interfaces must include
+[3.616s]   '<member_of_group>rosidl_interface_packages</member_of_group>' in their
+[3.616s]   package.xml
+[3.616s] Call Stack (most recent call first):
+[3.616s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[3.616s] 
+[3.616s] [0m
+[3.616s] -- Configuring incomplete, errors occurred!
+[3.616s] See also "/home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2/CMakeFiles/CMakeOutput.log".
+[3.635s] Invoked command in '/home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2' returned '1': /usr/bin/cmake /home/hawkrige/firefighting_uav_ws/src/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2

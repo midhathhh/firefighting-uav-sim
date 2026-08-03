@@ -1,0 +1,242 @@
+[0.011s] Invoking command in '/home/hawkrige/firefighting_uav_ws/build/fast_lio': AMENT_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hawkrige/firefighting_uav_ws/src/FAST_LIO -DCMAKE_INSTALL_PREFIX=/home/hawkrige/firefighting_uav_ws/install/fast_lio
+[0.025s] Current CPU archtecture: x86_64
+[0.029s] Processer number:  8
+[0.029s] core for MP: 3
+[0.034s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found version "3.10.12") 
+[0.034s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.212s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.250s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.253s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.269s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.273s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.286s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.321s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.322s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.428s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.481s] -- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.500s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.513s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.531s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.548s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[0.559s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.581s] -- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)
+[0.621s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.655s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.967s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.974s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.137s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.144s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.150s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.296s] -- Found Qhull version 8.0.2
+[1.449s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.627s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.629s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.694s] -- Found livox_ros_driver2: 1.0.0 (/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake)
+[1.719s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.731s] CMake Warning (dev) at CMakeLists.txt:81 (find_package):
+[1.731s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[1.731s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[1.731s]   command to set the policy and suppress this warning.
+[1.731s] 
+[1.731s]   CMake variable PCL_ROOT is set to:
+[1.731s] 
+[1.731s]     /usr
+[1.731s] 
+[1.731s]   For compatibility, CMake is ignoring the variable.
+[1.731s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.731s] 
+[1.738s] Eigen:/usr/include/eigen3
+[1.738s] -- PCL: /usr/include/pcl-1.12
+[2.000s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.310s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.427s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.452s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.475s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.475s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.475s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.475s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.577s] -- Configuring done
+[2.665s] -- Generating done
+[2.690s] -- Build files have been written to: /home/hawkrige/firefighting_uav_ws/build/fast_lio
+[2.714s] Invoked command in '/home/hawkrige/firefighting_uav_ws/build/fast_lio' returned '0': AMENT_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hawkrige/firefighting_uav_ws/src/FAST_LIO -DCMAKE_INSTALL_PREFIX=/home/hawkrige/firefighting_uav_ws/install/fast_lio
+[2.715s] Invoking command in '/home/hawkrige/firefighting_uav_ws/build/fast_lio': AMENT_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/hawkrige/firefighting_uav_ws/build/fast_lio -- -j8 -l8
+[2.767s] Consolidate compiler generated dependencies of target fast_lio__rosidl_generator_c
+[2.778s] [  2%] Built target fast_lio__cpp
+[2.779s] [  5%] Built target fast_lio__rs
+[2.779s] [ 13%] Built target fast_lio__rosidl_generator_c
+[2.791s] [ 13%] Built target ament_cmake_python_copy_fast_lio
+[2.793s] Consolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_cpp
+[2.794s] Consolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_introspection_cpp
+[2.798s] Consolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_fastrtps_cpp
+[2.810s] Consolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_introspection_c
+[2.810s] Consolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_c
+[2.813s] Consolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_fastrtps_c
+[2.815s] [ 22%] Built target fast_lio__rosidl_typesupport_cpp
+[2.817s] [ 30%] Built target fast_lio__rosidl_typesupport_introspection_cpp
+[2.821s] [ 38%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp
+[2.829s] [ 47%] Built target fast_lio__rosidl_typesupport_introspection_c
+[2.831s] [ 55%] Built target fast_lio__rosidl_typesupport_c
+[2.832s] [ 63%] Built target fast_lio__rosidl_typesupport_fastrtps_c
+[2.857s] [ 63%] Built target fast_lio
+[2.858s] Consolidate compiler generated dependencies of target fastlio_mapping
+[2.881s] [ 66%] Built target fast_lio__py
+[2.885s] [ 77%] Built target fastlio_mapping
+[2.895s] Consolidate compiler generated dependencies of target fast_lio__rosidl_generator_py
+[2.908s] [ 83%] Built target fast_lio__rosidl_generator_py
+[2.922s] Consolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_fastrtps_c__pyext
+[2.923s] Consolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_c__pyext
+[2.924s] Consolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_introspection_c__pyext
+[2.936s] [ 91%] Built target fast_lio__rosidl_typesupport_c__pyext
+[2.936s] [ 94%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext
+[2.936s] [100%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext
+[3.101s] running egg_info
+[3.102s] writing fast_lio.egg-info/PKG-INFO
+[3.102s] writing dependency_links to fast_lio.egg-info/dependency_links.txt
+[3.103s] writing top-level names to fast_lio.egg-info/top_level.txt
+[3.106s] reading manifest file 'fast_lio.egg-info/SOURCES.txt'
+[3.106s] writing manifest file 'fast_lio.egg-info/SOURCES.txt'
+[3.139s] [100%] Built target ament_cmake_python_build_fast_lio_egg
+[3.153s] Invoked command in '/home/hawkrige/firefighting_uav_ws/build/fast_lio' returned '0': AMENT_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/hawkrige/firefighting_uav_ws/build/fast_lio -- -j8 -l8
+[3.154s] Invoking command in '/home/hawkrige/firefighting_uav_ws/build/fast_lio': AMENT_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/hawkrige/firefighting_uav_ws/build/fast_lio
+[3.164s] -- Install configuration: "Release"
+[3.164s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio
+[3.165s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio
+[3.165s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg
+[3.165s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[3.165s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.c
+[3.165s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.h
+[3.165s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.h
+[3.165s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.h
+[3.166s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.h
+[3.166s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_c__visibility_control.h
+[3.166s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/library_path.sh
+[3.166s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/library_path.dsv
+[3.166s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so
+[3.166s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio
+[3.166s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg
+[3.166s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.hpp
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__traits.hpp
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__builder.hpp
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.hpp
+[3.167s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.hpp
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/dds_fastrtps
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[3.168s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.c
+[3.169s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h
+[3.169s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.169s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so
+[3.169s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so
+[3.170s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio
+[3.170s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg
+[3.170s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[3.170s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp
+[3.171s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.cpp
+[3.171s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so
+[3.171s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so
+[3.171s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/pythonpath.sh
+[3.171s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/pythonpath.dsv
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info
+[3.172s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/PKG-INFO
+[3.172s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/top_level.txt
+[3.172s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.172s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/libfast_lio__rosidl_generator_py.so
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d_s.c
+[3.172s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py
+[3.172s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.173s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c
+[3.204s] Listing '/home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio'...
+[3.204s] Compiling '/home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py'...
+[3.204s] Listing '/home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg'...
+[3.209s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.210s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.210s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.211s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so
+[3.211s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/rust_packages/fast_lio
+[3.211s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust
+[3.211s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/build.rs
+[3.212s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/Cargo.toml
+[3.212s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src
+[3.212s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src/lib.rs
+[3.212s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src/msg
+[3.212s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src/msg/rmw.rs
+[3.213s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src/msg.rs
+[3.213s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/msg/Pose6D.idl
+[3.213s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/msg/Pose6D.msg
+[3.213s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/fast_lio/fastlio_mapping
+[3.213s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config
+[3.213s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/avia.yaml
+[3.213s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/ouster64.yaml
+[3.213s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/velodyne.yaml
+[3.213s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/mid360.yaml
+[3.214s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/horizon.yaml
+[3.214s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/launch
+[3.214s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/launch/mapping.launch.py
+[3.214s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch
+[3.214s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rviz
+[3.214s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rviz/fastlio.rviz
+[3.214s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio
+[3.214s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio
+[3.215s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh
+[3.215s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv
+[3.216s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/path.sh
+[3.216s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/path.dsv
+[3.216s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/local_setup.bash
+[3.216s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/local_setup.sh
+[3.216s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/local_setup.zsh
+[3.216s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/local_setup.dsv
+[3.216s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/package.dsv
+[3.216s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/packages/fast_lio
+[3.216s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake
+[3.217s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake
+[3.217s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake
+[3.217s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake
+[3.217s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cppExport.cmake
+[3.217s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.217s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[3.217s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake
+[3.217s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake
+[3.217s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake
+[3.218s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake
+[3.218s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake
+[3.218s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake
+[3.218s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake
+[3.218s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake
+[3.218s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake
+[3.218s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake
+[3.218s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake
+[3.219s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.219s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake
+[3.220s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake
+[3.220s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.220s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.220s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.220s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[3.221s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake
+[3.221s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake
+[3.221s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/package.xml
+[3.221s] Invoked command in '/home/hawkrige/firefighting_uav_ws/build/fast_lio' returned '0': AMENT_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble LD_LIBRARY_PATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/hawkrige/firefighting_uav_ws/build/fast_lio

@@ -1,0 +1,187 @@
+[0.000000] (-) TimerEvent: {}
+[0.000675] (-) JobUnselected: {'identifier': 'livox_ros_driver2'}
+[0.000735] (-) JobUnselected: {'identifier': 'livox_sdk2'}
+[0.000788] (fast_lio) JobQueued: {'identifier': 'fast_lio', 'dependencies': OrderedDict([('livox_ros_driver2', '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2')])}
+[0.001666] (fast_lio) JobStarted: {'identifier': 'fast_lio'}
+[0.019343] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'cmake'}
+[0.021844] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'build'}
+[0.023342] (fast_lio) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hawkrige/firefighting_uav_ws/build/fast_lio', '--', '-j8', '-l8'], 'cwd': '/home/hawkrige/firefighting_uav_ws/build/fast_lio', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hawkrige'), ('LC_TIME', 'ur_PK'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hawkrige'), ('OLDPWD', '/home/hawkrige'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/hawkrige/.nvm/versions/node/v22.23.1/bin'), ('NVM_INC', '/home/hawkrige/.nvm/versions/node/v22.23.1/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ur_PK'), ('SYSTEMD_EXEC_PID', '2103'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/hawkrige/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'hawkrige'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hawkrige'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/hawkrige/.nvm/versions/node/v22.23.1/bin:/opt/ros/humble/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/hawkrige/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hawkrige-T480:@/tmp/.ICE-unix/1917,unix/hawkrige-T480:/tmp/.ICE-unix/1917'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ur_PK'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/4e5203b2_c330_4858_82dd_9135f13881c4'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ur_PK'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ur_PK'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ur_PK'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'ur_PK'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hawkrige/firefighting_uav_ws/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ur_PK'), ('LC_PAPER', 'ur_PK'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble')]), 'shell': False}
+[0.098614] (-) TimerEvent: {}
+[0.150175] (fast_lio) StdoutLine: {'line': b'[  2%] Built target fast_lio__rs\n'}
+[0.150752] (fast_lio) StdoutLine: {'line': b'[  5%] Built target fast_lio__cpp\n'}
+[0.155858] (fast_lio) StdoutLine: {'line': b'[ 13%] Built target fast_lio__rosidl_generator_c\n'}
+[0.170664] (fast_lio) StdoutLine: {'line': b'[ 13%] Built target ament_cmake_python_copy_fast_lio\n'}
+[0.197859] (fast_lio) StdoutLine: {'line': b'[ 33%] Built target fast_lio__rosidl_typesupport_introspection_cpp\n'}
+[0.198489] (fast_lio) StdoutLine: {'line': b'[ 36%] Built target fast_lio__rosidl_typesupport_cpp\n'}
+[0.198726] (-) TimerEvent: {}
+[0.199035] (fast_lio) StdoutLine: {'line': b'[ 38%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp\n'}
+[0.202323] (fast_lio) StdoutLine: {'line': b'[ 47%] Built target fast_lio__rosidl_typesupport_introspection_c\n'}
+[0.202656] (fast_lio) StdoutLine: {'line': b'[ 55%] Built target fast_lio__rosidl_typesupport_fastrtps_c\n'}
+[0.202892] (fast_lio) StdoutLine: {'line': b'[ 63%] Built target fast_lio__rosidl_typesupport_c\n'}
+[0.233450] (fast_lio) StdoutLine: {'line': b'[ 63%] Built target fast_lio\n'}
+[0.267776] (fast_lio) StdoutLine: {'line': b'[ 66%] Built target fast_lio__py\n'}
+[0.299031] (-) TimerEvent: {}
+[0.307076] (fast_lio) StdoutLine: {'line': b'[ 72%] Built target fast_lio__rosidl_generator_py\n'}
+[0.323564] (fast_lio) StdoutLine: {'line': b'[ 83%] Built target fastlio_mapping\n'}
+[0.353729] (fast_lio) StdoutLine: {'line': b'[ 88%] Built target fast_lio__rosidl_typesupport_c__pyext\n'}
+[0.354426] (fast_lio) StdoutLine: {'line': b'[ 94%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.358006] (fast_lio) StdoutLine: {'line': b'[100%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext\n'}
+[0.399090] (-) TimerEvent: {}
+[0.499369] (-) TimerEvent: {}
+[0.599636] (-) TimerEvent: {}
+[0.620324] (fast_lio) StdoutLine: {'line': b'running egg_info\n'}
+[0.621308] (fast_lio) StdoutLine: {'line': b'writing fast_lio.egg-info/PKG-INFO\n'}
+[0.621599] (fast_lio) StdoutLine: {'line': b'writing dependency_links to fast_lio.egg-info/dependency_links.txt\n'}
+[0.622028] (fast_lio) StdoutLine: {'line': b'writing top-level names to fast_lio.egg-info/top_level.txt\n'}
+[0.627250] (fast_lio) StdoutLine: {'line': b"reading manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[0.628312] (fast_lio) StdoutLine: {'line': b"writing manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[0.677414] (fast_lio) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_fast_lio_egg\n'}
+[0.696582] (fast_lio) CommandEnded: {'returncode': 0}
+[0.698070] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'install'}
+[0.699757] (-) TimerEvent: {}
+[0.713397] (fast_lio) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hawkrige/firefighting_uav_ws/build/fast_lio'], 'cwd': '/home/hawkrige/firefighting_uav_ws/build/fast_lio', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hawkrige'), ('LC_TIME', 'ur_PK'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hawkrige'), ('OLDPWD', '/home/hawkrige'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NVM_BIN', '/home/hawkrige/.nvm/versions/node/v22.23.1/bin'), ('NVM_INC', '/home/hawkrige/.nvm/versions/node/v22.23.1/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ur_PK'), ('SYSTEMD_EXEC_PID', '2103'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/hawkrige/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'hawkrige'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hawkrige'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/hawkrige/.nvm/versions/node/v22.23.1/bin:/opt/ros/humble/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/hawkrige/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hawkrige-T480:@/tmp/.ICE-unix/1917,unix/hawkrige-T480:/tmp/.ICE-unix/1917'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ur_PK'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/4e5203b2_c330_4858_82dd_9135f13881c4'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ur_PK'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ur_PK'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ur_PK'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'ur_PK'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hawkrige/firefighting_uav_ws/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ur_PK'), ('LC_PAPER', 'ur_PK'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2:/opt/ros/humble')]), 'shell': False}
+[0.727992] (fast_lio) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[0.728556] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio\n'}
+[0.728751] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio\n'}
+[0.728963] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[0.729166] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[0.729392] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.c\n'}
+[0.729581] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.h\n'}
+[0.729706] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.h\n'}
+[0.729847] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.h\n'}
+[0.729990] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.h\n'}
+[0.730115] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.730240] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/library_path.sh\n'}
+[0.730410] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/library_path.dsv\n'}
+[0.730564] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so\n'}
+[0.730772] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio\n'}
+[0.730957] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[0.731234] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[0.731548] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h\n'}
+[0.731777] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.732018] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so\n'}
+[0.732211] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio\n'}
+[0.732403] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[0.732568] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[0.732699] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.hpp\n'}
+[0.732950] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__traits.hpp\n'}
+[0.733165] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__builder.hpp\n'}
+[0.733314] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.hpp\n'}
+[0.733445] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.733585] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.hpp\n'}
+[0.733704] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio\n'}
+[0.733833] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[0.733984] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[0.734116] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.734260] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/dds_fastrtps\n'}
+[0.734600] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.734753] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.734919] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio\n'}
+[0.735036] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[0.735153] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[0.735300] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.c\n'}
+[0.735857] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h\n'}
+[0.736153] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.736377] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so\n'}
+[0.737123] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so\n'}
+[0.737492] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio\n'}
+[0.737728] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[0.737819] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[0.737946] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.738167] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.cpp\n'}
+[0.738345] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so\n'}
+[0.739373] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so\n'}
+[0.739743] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/pythonpath.sh\n'}
+[0.739953] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/pythonpath.dsv\n'}
+[0.740140] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info\n'}
+[0.740344] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[0.740490] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[0.740679] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.740888] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.741142] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio\n'}
+[0.741373] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.741703] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/libfast_lio__rosidl_generator_py.so\n'}
+[0.741869] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.742045] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.742206] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.742350] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg\n'}
+[0.742566] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py\n'}
+[0.742692] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py\n'}
+[0.742776] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d_s.c\n'}
+[0.742875] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py\n'}
+[0.742948] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.743092] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c\n'}
+[0.800081] (-) TimerEvent: {}
+[0.805785] (fast_lio) StdoutLine: {'line': b"Listing '/home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio'...\n"}
+[0.806004] (fast_lio) StdoutLine: {'line': b"Listing '/home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg'...\n"}
+[0.812663] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.813579] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.814621] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.815582] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so\n'}
+[0.815951] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/rust_packages/fast_lio\n'}
+[0.816227] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust\n'}
+[0.816496] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/build.rs\n'}
+[0.816707] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/Cargo.toml\n'}
+[0.816847] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src\n'}
+[0.816986] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src/lib.rs\n'}
+[0.817143] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src/msg\n'}
+[0.817300] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src/msg/rmw.rs\n'}
+[0.817467] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rust/src/msg.rs\n'}
+[0.817698] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/msg/Pose6D.idl\n'}
+[0.817853] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/msg/Pose6D.msg\n'}
+[0.818009] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/lib/fast_lio/fastlio_mapping\n'}
+[0.818163] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config\n'}
+[0.818323] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/avia.yaml\n'}
+[0.818626] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/ouster64.yaml\n'}
+[0.818852] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/hospital_sim.yaml\n'}
+[0.819030] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/velodyne.yaml\n'}
+[0.819187] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/mid360.yaml\n'}
+[0.819342] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/config/horizon.yaml\n'}
+[0.819538] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/launch\n'}
+[0.819813] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/launch/mapping.launch.py\n'}
+[0.819966] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch\n'}
+[0.820098] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rviz\n'}
+[0.820225] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/rviz/fastlio.rviz\n'}
+[0.820346] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio\n'}
+[0.820578] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio\n'}
+[0.820721] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh\n'}
+[0.820877] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv\n'}
+[0.821015] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/path.sh\n'}
+[0.821152] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/environment/path.dsv\n'}
+[0.821280] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/local_setup.bash\n'}
+[0.821423] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/local_setup.sh\n'}
+[0.821751] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/local_setup.zsh\n'}
+[0.821910] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/local_setup.dsv\n'}
+[0.822060] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/package.dsv\n'}
+[0.822284] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/ament_index/resource_index/packages/fast_lio\n'}
+[0.822478] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake\n'}
+[0.822652] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake\n'}
+[0.822733] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.822808] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake\n'}
+[0.822887] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cppExport.cmake\n'}
+[0.823040] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.823184] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake\n'}
+[0.823336] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.823493] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake\n'}
+[0.823816] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake\n'}
+[0.823968] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake\n'}
+[0.824096] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.824340] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake\n'}
+[0.824661] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake\n'}
+[0.824827] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake\n'}
+[0.825161] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake\n'}
+[0.825427] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake\n'}
+[0.825669] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake\n'}
+[0.825828] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.825988] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.826242] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.826467] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.826677] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.826813] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.826944] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[0.827084] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake\n'}
+[0.827241] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake\n'}
+[0.827369] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/fast_lio/share/fast_lio/package.xml\n'}
+[0.830742] (fast_lio) CommandEnded: {'returncode': 0}
+[0.874520] (fast_lio) JobEnded: {'identifier': 'fast_lio', 'rc': 0}
+[0.875317] (-) EventReactorShutdown: {}

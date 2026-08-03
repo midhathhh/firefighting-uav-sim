@@ -1,0 +1,374 @@
+[0.012s] Invoking command in '/home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hawkrige/firefighting_uav_ws/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2
+[0.091s] -- The C compiler identification is GNU 11.4.0
+[0.171s] -- The CXX compiler identification is GNU 11.4.0
+[0.182s] -- Detecting C compiler ABI info
+[0.270s] -- Detecting C compiler ABI info - done
+[0.280s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.281s] -- Detecting C compile features
+[0.281s] -- Detecting C compile features - done
+[0.286s] -- Detecting CXX compiler ABI info
+[0.394s] -- Detecting CXX compiler ABI info - done
+[0.408s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.409s] -- Detecting CXX compile features
+[0.409s] -- Detecting CXX compile features - done
+[0.411s] -- livox_ros_driver2 version: 1.2.6
+[0.412s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.671s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.293s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.315s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.423s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.645s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.655s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.915s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.985s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.213s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.250s] -- Looking for pthread.h
+[2.485s] -- Looking for pthread.h - found
+[2.488s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.805s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.813s] -- Found Threads: TRUE  
+[3.324s] -- Checking for module 'eigen3'
+[3.356s] --   Found eigen3, version 3.4.0
+[3.446s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[3.446s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[3.542s] -- Checking for module 'flann'
+[3.588s] --   Found flann, version 1.9.1
+[3.740s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[3.741s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[7.193s] -- Checking for module 'libusb-1.0'
+[7.244s] --   Found libusb-1.0, version 1.0.25
+[7.374s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[7.375s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[7.620s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[8.146s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[8.159s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[8.175s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[8.538s] -- Found Qhull version 8.0.2
+[8.947s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[9.485s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[9.488s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[9.492s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[9.495s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[9.501s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[9.501s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[9.503s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[9.505s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[9.509s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[9.513s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[9.517s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[9.520s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[9.524s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[9.528s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[9.532s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[9.535s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[9.541s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[9.541s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[9.544s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[9.548s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[9.550s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[9.551s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[9.553s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[9.556s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[9.559s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[9.671s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[9.673s] -- Checking for module 'apr-1'
+[9.683s] --   No package 'apr-1' found
+[10.498s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[11.321s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[12.388s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[12.445s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[12.448s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[12.505s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[12.506s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[12.507s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[12.507s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[12.565s] -- Found PythonExtra: .so  
+[12.929s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[13.119s] -- Added test 'copyright' to check source files copyright and LICENSE
+[13.144s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[13.148s] -- Configured cppcheck include dirs: /home/hawkrige/firefighting_uav_ws/src/livox_ros_driver2/3rdparty;/home/hawkrige/firefighting_uav_ws/src/livox_ros_driver2/src
+[13.149s] -- Configured cppcheck exclude dirs and/or files: 
+[13.162s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[13.162s] -- Configured cpplint exclude dirs and/or files: 
+[13.165s] -- Added test 'flake8' to check Python code syntax and style conventions
+[13.171s] -- Added test 'lint_cmake' to check CMake code style
+[13.172s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[13.189s] -- Added test 'uncrustify' to check C / C++ code style
+[13.190s] -- Configured uncrustify additional arguments: 
+[13.191s] -- Added test 'xmllint' to check XML markup files
+[13.198s] -- Configuring done
+[13.493s] -- Generating done
+[13.586s] -- Build files have been written to: /home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2
+[13.688s] Invoked command in '/home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hawkrige/firefighting_uav_ws/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2
+[13.691s] Invoking command in '/home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2 -- -j8 -l8
+[13.925s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[13.942s] [  3%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2_node.dir/rclcpp_components/node_main_livox_ros_driver2_node.cpp.o[0m
+[13.956s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[13.972s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[14.029s] [  6%] Built target ament_cmake_python_copy_livox_ros_driver2
+[14.999s] running egg_info
+[15.003s] creating livox_ros_driver2.egg-info
+[15.005s] writing livox_ros_driver2.egg-info/PKG-INFO
+[15.006s] writing dependency_links to livox_ros_driver2.egg-info/dependency_links.txt
+[15.006s] writing top-level names to livox_ros_driver2.egg-info/top_level.txt
+[15.006s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[15.024s] reading manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[15.026s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[15.151s] [  6%] Built target ament_cmake_python_build_livox_ros_driver2_egg
+[15.840s] [  8%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_point__functions.c.o[0m
+[15.862s] [ 10%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_msg__functions.c.o[0m
+[15.924s] [ 10%] Built target livox_interfaces2__cpp
+[15.981s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[15.982s] [ 13%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[16.000s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[16.152s] [ 17%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_generator_c.so[0m
+[16.310s] [ 17%] Built target livox_interfaces2__rs
+[16.450s] [ 17%] Built target livox_interfaces2__rosidl_generator_c
+[16.486s] [ 18%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[16.498s] [ 20%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[16.508s] [ 22%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[18.266s] [ 24%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_point__type_support.cpp.o[0m
+[18.292s] [ 25%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp.o[0m
+[18.321s] [ 27%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_point__type_support.cpp.o[0m
+[18.857s] [ 29%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_point__type_support.c.o[0m
+[19.005s] [ 31%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_msg__type_support.c.o[0m
+[19.062s] [ 32%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[19.179s] [ 34%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_typesupport_introspection_c.so[0m
+[19.236s] [ 36%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[19.361s] [ 36%] Built target livox_interfaces2__rosidl_typesupport_introspection_c
+[19.391s] [ 37%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[19.403s] [ 39%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[19.558s] [ 41%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_c.so[0m
+[19.685s] [ 41%] Built target livox_interfaces2__rosidl_typesupport_c
+[19.705s] [ 43%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_msg__type_support.cpp.o[0m
+[19.777s] [ 44%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_point__type_support_c.cpp.o[0m
+[20.065s] [ 46%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_msg__type_support_c.cpp.o[0m
+[20.766s] [ 48%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_cpp.so[0m
+[21.058s] [ 48%] Built target livox_interfaces2__rosidl_typesupport_cpp
+[21.200s] [ 50%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/livox_ros_driver2.cpp.o[0m
+[21.200s] [ 51%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lddc.cpp.o[0m
+[21.201s] [ 53%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/driver_node.cpp.o[0m
+[21.307s] [ 55%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so[0m
+[21.378s] [ 56%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lds.cpp.o[0m
+[21.759s] [ 56%] Built target livox_interfaces2__rosidl_typesupport_introspection_cpp
+[21.795s] [ 58%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lds_lidar.cpp.o[0m
+[21.983s] [ 60%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so[0m
+[22.111s] [ 62%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so[0m
+[22.331s] [ 62%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_c
+[22.351s] [ 62%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_cpp
+[22.372s] [ 63%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/comm.cpp.o[0m
+[22.415s] [ 65%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/ldq.cpp.o[0m
+[25.994s] [ 67%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/semaphore.cpp.o[0m
+[26.447s] [ 68%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/lidar_imu_data_queue.cpp.o[0m
+[26.733s] [ 70%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/cache_index.cpp.o[0m
+[26.747s] [ 72%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/pub_handler.cpp.o[0m
+[27.961s] [ 74%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_cfg_file.cpp.o[0m
+[28.602s] [ 75%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_livox_lidar_cfg.cpp.o[0m
+[29.114s] [ 77%] [32m[1mLinking CXX executable livox_ros_driver2_node[0m
+[29.756s] [ 77%] Built target livox_ros_driver2_node
+[29.815s] [ 77%] Built target livox_interfaces2
+[29.832s] [ 79%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/lidar_common_callback.cpp.o[0m
+[31.338s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[31.695s] [ 82%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/livox_lidar_callback.cpp.o[0m
+[35.001s] [ 82%] Built target livox_interfaces2__py
+[35.083s] [ 84%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_point_s.c.o[0m
+[35.094s] [ 86%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_msg_s.c.o[0m
+[35.719s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so[0m
+[35.928s] [ 87%] Built target livox_interfaces2__rosidl_generator_py
+[35.994s] [ 89%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[36.438s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[36.628s] [ 91%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext
+[36.727s] [ 93%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c.o[0m
+[37.286s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[37.474s] [ 94%] Built target livox_ros_driver2__rosidl_typesupport_c__pyext
+[47.596s] [ 96%] [32m[1mLinking CXX shared library liblivox_ros_driver2.so[0m
+[49.015s] [ 96%] Built target livox_ros_driver2
+[49.047s] [ 98%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[49.191s] [100%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[49.247s] [100%] Built target livox_ros_driver2__rosidl_typesupport_introspection_c__pyext
+[49.264s] Invoked command in '/home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2 -- -j8 -l8
+[49.280s] Invoking command in '/home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2
+[49.291s] -- Install configuration: ""
+[49.292s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/ament_index/resource_index/rosidl_interfaces/livox_ros_driver2
+[49.292s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[49.292s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[49.292s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[49.293s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.h
+[49.293s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.c
+[49.293s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.c
+[49.293s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.h
+[49.294s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.h
+[49.294s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.h
+[49.294s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.h
+[49.294s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.h
+[49.294s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.h
+[49.295s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.h
+[49.295s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_c__visibility_control.h
+[49.295s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.sh
+[49.295s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.dsv
+[49.295s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so
+[49.296s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so" to ""
+[49.296s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[49.297s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[49.297s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[49.297s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_c.h
+[49.297s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_c.h
+[49.297s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[49.297s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so
+[49.298s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so" to ""
+[49.298s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[49.298s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[49.298s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[49.298s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_c.h
+[49.299s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_c.h
+[49.299s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.c
+[49.299s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.c
+[49.299s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[49.299s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so
+[49.299s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so" to ""
+[49.299s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so
+[49.300s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so" to ""
+[49.300s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[49.301s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[49.301s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[49.301s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.hpp
+[49.301s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.hpp
+[49.301s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.hpp
+[49.302s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__traits.hpp
+[49.302s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.hpp
+[49.302s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__builder.hpp
+[49.302s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__traits.hpp
+[49.303s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__builder.hpp
+[49.303s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.hpp
+[49.303s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_cpp__visibility_control.hpp
+[49.303s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.hpp
+[49.303s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[49.304s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[49.304s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[49.304s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/dds_fastrtps
+[49.304s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_cpp.hpp
+[49.304s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[49.305s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[49.305s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so
+[49.305s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so" to ""
+[49.305s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[49.305s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[49.305s] -- Up-to-date: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[49.305s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.cpp
+[49.305s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_cpp.hpp
+[49.306s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_cpp.hpp
+[49.306s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp
+[49.306s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so
+[49.306s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so" to ""
+[49.307s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so
+[49.307s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so" to ""
+[49.307s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.sh
+[49.307s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.dsv
+[49.308s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info
+[49.308s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/PKG-INFO
+[49.308s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/top_level.txt
+[49.308s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/SOURCES.txt
+[49.309s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/dependency_links.txt
+[49.309s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2
+[49.309s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[49.309s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg
+[49.310s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg_s.c
+[49.310s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py
+[49.310s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point_s.c
+[49.310s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py
+[49.310s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py
+[49.311s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py
+[49.311s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[49.311s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c
+[49.311s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c
+[49.312s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[49.312s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so
+[49.312s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c
+[49.367s] Listing '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2'...
+[49.367s] Compiling '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py'...
+[49.367s] Listing '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg'...
+[49.368s] Compiling '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py'...
+[49.368s] Compiling '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py'...
+[49.368s] Compiling '/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py'...
+[49.375s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[49.375s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[49.376s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[49.376s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[49.377s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[49.377s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[49.378s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_interfaces2__rosidl_generator_py.so
+[49.378s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_interfaces2__rosidl_generator_py.so" to ""
+[49.380s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/ament_index/resource_index/rust_packages/livox_ros_driver2
+[49.380s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust
+[49.380s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/build.rs
+[49.380s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/Cargo.toml
+[49.381s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src
+[49.381s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/lib.rs
+[49.381s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/msg
+[49.381s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/msg/rmw.rs
+[49.381s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/msg.rs
+[49.381s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.idl
+[49.381s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.idl
+[49.382s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.msg
+[49.382s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.msg
+[49.382s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/livox_ros_driver2/livox_ros_driver2_node
+[49.383s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/livox_ros_driver2/livox_ros_driver2_node" to ""
+[49.383s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2.so
+[49.388s] -- Set runtime path of "/home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/lib/liblivox_ros_driver2.so" to ""
+[49.388s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/config
+[49.388s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/mixed_HAP_MID360_config.json
+[49.388s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/MID360s_config.json
+[49.389s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/HAP_config.json
+[49.389s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/MID360_config.json
+[49.389s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS2.rviz
+[49.389s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS1.rviz
+[49.389s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2
+[49.389s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/msg_MID360_launch.py
+[49.390s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_MID360s_launch.py
+[49.390s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_MID360_launch.py
+[49.390s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_mixed.py
+[49.390s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/msg_HAP_launch.py
+[49.390s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/msg_MID360s_launch.py
+[49.390s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_HAP_launch.py
+[49.391s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/ament_index/resource_index/package_run_dependencies/livox_ros_driver2
+[49.391s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/ament_index/resource_index/parent_prefix_path/livox_ros_driver2
+[49.391s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.sh
+[49.391s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.dsv
+[49.391s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.sh
+[49.391s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.dsv
+[49.392s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.bash
+[49.392s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.sh
+[49.392s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.zsh
+[49.392s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.dsv
+[49.392s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv
+[49.392s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/ament_index/resource_index/packages/livox_ros_driver2
+[49.393s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/ament_index/resource_index/rclcpp_components/livox_ros_driver2
+[49.393s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport.cmake
+[49.393s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport-noconfig.cmake
+[49.393s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport.cmake
+[49.394s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[49.394s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport.cmake
+[49.394s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[49.394s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport.cmake
+[49.394s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport-noconfig.cmake
+[49.395s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cppExport.cmake
+[49.395s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport.cmake
+[49.395s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[49.395s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport.cmake
+[49.395s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[49.396s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport.cmake
+[49.396s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport-noconfig.cmake
+[49.396s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport.cmake
+[49.396s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport-noconfig.cmake
+[49.397s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake-extras.cmake
+[49.397s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_dependencies-extras.cmake
+[49.397s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_include_directories-extras.cmake
+[49.397s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_libraries-extras.cmake
+[49.397s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_targets-extras.cmake
+[49.398s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[49.398s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[49.398s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[49.398s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config.cmake
+[49.398s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config-version.cmake
+[49.399s] -- Installing: /home/hawkrige/firefighting_uav_ws/install/livox_ros_driver2/share/livox_ros_driver2/package.xml
+[49.401s] Invoked command in '/home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hawkrige/firefighting_uav_ws/build/livox_ros_driver2
