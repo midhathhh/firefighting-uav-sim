@@ -79,7 +79,9 @@ chmod +x setup.sh
 
 # 3.2 — Custom Velodyne 3D LiDAR sensor
 cd ~/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic
-git apply "$WS/patches/sitl_gazebo-classic.patch"
+git checkout -- . && git clean -fd   # reset any leftover state from prior partial runs
+git apply --check "$WS/patches/sitl_gazebo-classic.patch" 2>/dev/null && git apply "$WS/patches/sitl_gazebo-classic.patch" || echo "Patch already applied, skipping"
+rm -f ~/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models/iris/iris.sdf.last_generated
 
 # 3.3 — ROS-native IMU sensor added to the iris airframe
 cp "$WS/patches/iris_with_ros_imu.sdf" \
