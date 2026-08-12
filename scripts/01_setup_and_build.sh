@@ -24,7 +24,7 @@ sudo apt install -y \
   ros-humble-pcl-conversions \
   mesa-utils
 
-gazebo --version   # expect 11.10.2 or later
+gazebo --version || true   # expect 11.10.2 or later (exits non-zero even on success)
 
 # ------------------------------------------------------------
 # 2. Clone repositories at verified commits
