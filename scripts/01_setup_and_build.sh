@@ -1,0 +1,146 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# ============================================================
+# Firefighting UAV Sim — Setup + Build
+# WS = your cloned repo (contains patches/, setup_notes/, src/)
+# ============================================================
+
+WS=~/firefighting-uav-sim
+
+# ------------------------------------------------------------
+# 1. System prerequisites
+# ------------------------------------------------------------
+sudo apt update
+sudo apt install -y git cmake build-essential
+
+sudo apt install -y \
+  python3-colcon-common-extensions \
+  ros-humble-xacro \
+  ros-humble-velodyne-description \
+  ros-humble-velodyne-gazebo-plugins \
+  ros-humble-velodyne-simulator \
+  ros-humble-pcl-ros \
+  ros-humble-pcl-conversions \
+  mesa-utils
+
+gazebo --version   # expect 11.10.2 or later
+
+# ------------------------------------------------------------
+# 2. Clone repositories at verified commits
+# ------------------------------------------------------------
+mkdir -p "$WS/src"
+cd ~
+
+# PX4 Autopilot
+[ -d ~/PX4-Autopilot ] || git clone https://github.com/PX4/PX4-Autopilot.git
+cd ~/PX4-Autopilot
+git checkout 1555f2bd2229544c43966ab5f94879c41d8e1e01
+git submodule update --init --recursive
+cd ~
+
+# Hospital world (ROS 2 branch)
+[ -d ~/aws-robomaker-hospital-world ] || git clone https://github.com/aws-robotics/aws-robomaker-hospital-world.git
+cd ~/aws-robomaker-hospital-world
+git checkout ros2
+git checkout 7161eb8448f5cba6a469da7a79ae5d660b0b7f58
+cd ~
+
+# FAST-LIO2 (ROS 2 branch)
+cd "$WS/src"
+[ -d FAST_LIO ] || git clone https://github.com/hku-mars/FAST_LIO.git --recursive FAST_LIO
+cd FAST_LIO
+git checkout ROS2
+git checkout a4743b095409588842a5b30ddfa27e29d2f99164
+cd "$WS/src"
+
+# Livox ROS Driver 2
+[ -d livox_ros_driver2 ] || git clone https://github.com/Livox-SDK/livox_ros_driver2.git
+cd livox_ros_driver2
+git checkout 13eb05e4e6dd7a765b934d0c5fd6236676a57b49
+cd "$WS/src"
+
+# Livox SDK2 (native C++ SDK dependency)
+[ -d Livox-SDK2 ] || git clone https://github.com/Livox-SDK/Livox-SDK2.git
+cd Livox-SDK2
+git checkout 68ae1e1dc77f61f03c95d7c2809831e198d0aedd
+cd "$WS/src"
+
+# ------------------------------------------------------------
+# 3. Apply the custom fixes (from patches/)
+# ------------------------------------------------------------
+
+# 3.1 — Hospital world Fuel-hosted models (44 models, downloaded via setup.sh)
+cd ~/aws-robomaker-hospital-world
+chmod +x setup.sh
+./setup.sh
+
+# 3.2 — Custom Velodyne 3D LiDAR sensor
+cd ~/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic
+git apply "$WS/patches/sitl_gazebo-classic.patch"
+
+# 3.3 — ROS-native IMU sensor added to the iris airframe
+cp "$WS/patches/iris_with_ros_imu.sdf" \
+   ~/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models/iris/iris.sdf
+cp "$WS/patches/iris_with_ros_imu.sdf.jinja" \
+   ~/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models/iris/iris.sdf.jinja
+
+# ------------------------------------------------------------
+# 4. Build
+# ------------------------------------------------------------
+
+# Livox SDK2 (native library, required before livox_ros_driver2 will compile)
+cd "$WS/src/Livox-SDK2"
+mkdir -p build && cd build
+cmake ..
+make -j"$(nproc)"
+sudo make install
+sudo ldconfig
+
+# Livox ROS Driver 2
+cd "$WS/src/livox_ros_driver2"
+cp package_ROS2.xml package.xml
+source /opt/ros/humble/setup.bash
+./build.sh humble
+
+# FAST-LIO2
+cd "$WS"
+source install/setup.bash
+colcon build --packages-select fast_lio
+
+# Hospital world ROS 2 package
+cd ~/aws-robomaker-hospital-world
+source /opt/ros/humble/setup.bash
+colcon build
+
+# PX4 SITL (builds the vehicle + Gazebo Classic plugins)
+cd ~/PX4-Autopilot
+make px4_sitl gazebo-classic_iris_rplidar
+
+# ------------------------------------------------------------
+# 5. FAST-LIO2 config
+# ------------------------------------------------------------
+cp "$WS/patches/hospital_sim.yaml" \
+   "$WS/src/FAST_LIO/config/hospital_sim.yaml"
+cd "$WS"
+colcon build --packages-select fast_lio
+
+# ------------------------------------------------------------
+# 6. Environment variables — append to ~/.bashrc (safe to re-run)
+# ------------------------------------------------------------
+BASHRC=~/.bashrc
+grep -qxF 'export GAZEBO_MODEL_PATH=$HOME/aws-robomaker-hospital-world/models:$HOME/aws-robomaker-hospital-world/fuel_models:$HOME/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models' "$BASHRC" || \
+  echo 'export GAZEBO_MODEL_PATH=$HOME/aws-robomaker-hospital-world/models:$HOME/aws-robomaker-hospital-world/fuel_models:$HOME/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models' >> "$BASHRC"
+
+grep -qxF 'export GAZEBO_PLUGIN_PATH=$HOME/PX4-Autopilot/build/px4_sitl_default/build_gazebo-classic:/opt/ros/humble/lib' "$BASHRC" || \
+  echo 'export GAZEBO_PLUGIN_PATH=$HOME/PX4-Autopilot/build/px4_sitl_default/build_gazebo-classic:/opt/ros/humble/lib' >> "$BASHRC"
+
+grep -qxF 'export PX4_SIM_MODEL=gazebo-classic_iris_rplidar' "$BASHRC" || \
+  echo 'export PX4_SIM_MODEL=gazebo-classic_iris_rplidar' >> "$BASHRC"
+
+grep -qxF 'source /opt/ros/humble/setup.bash' "$BASHRC" || \
+  echo 'source /opt/ros/humble/setup.bash' >> "$BASHRC"
+
+source "$BASHRC"
+
+echo "Setup + build complete. Open 3 terminals and run the launch_terminalN scripts in order."
