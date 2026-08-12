@@ -7,12 +7,14 @@ set -euo pipefail
 # ============================================================
 
 WS=~/firefighting-uav-sim
+export DEBIAN_FRONTEND=noninteractive
+export TZ=Asia/Karachi
 
 # ------------------------------------------------------------
 # 1. System prerequisites
 # ------------------------------------------------------------
 sudo apt update
-sudo apt install -y git cmake build-essential
+sudo apt install -y git cmake build-essential python3-pip
 
 sudo apt install -y \
   python3-colcon-common-extensions \
@@ -33,14 +35,14 @@ mkdir -p "$WS/src"
 cd ~
 
 # PX4 Autopilot
-[ -d ~/PX4-Autopilot ] || git clone https://github.com/PX4/PX4-Autopilot.git
+[ -d ~/PX4-Autopilot/.git ] || git clone https://github.com/PX4/PX4-Autopilot.git
 cd ~/PX4-Autopilot
 git checkout 1555f2bd2229544c43966ab5f94879c41d8e1e01
 git submodule update --init --recursive
 cd ~
 
 # Hospital world (ROS 2 branch)
-[ -d ~/aws-robomaker-hospital-world ] || git clone https://github.com/aws-robotics/aws-robomaker-hospital-world.git
+[ -d ~/aws-robomaker-hospital-world/.git ] || git clone https://github.com/aws-robotics/aws-robomaker-hospital-world.git
 cd ~/aws-robomaker-hospital-world
 git checkout ros2
 git checkout 7161eb8448f5cba6a469da7a79ae5d660b0b7f58
@@ -48,20 +50,20 @@ cd ~
 
 # FAST-LIO2 (ROS 2 branch)
 cd "$WS/src"
-[ -d FAST_LIO ] || git clone https://github.com/hku-mars/FAST_LIO.git --recursive FAST_LIO
+[ -d FAST_LIO/.git ] || git clone https://github.com/hku-mars/FAST_LIO.git --recursive FAST_LIO
 cd FAST_LIO
 git checkout ROS2
 git checkout a4743b095409588842a5b30ddfa27e29d2f99164
 cd "$WS/src"
 
 # Livox ROS Driver 2
-[ -d livox_ros_driver2 ] || git clone https://github.com/Livox-SDK/livox_ros_driver2.git
+[ -d livox_ros_driver2/.git ] || git clone https://github.com/Livox-SDK/livox_ros_driver2.git
 cd livox_ros_driver2
 git checkout 13eb05e4e6dd7a765b934d0c5fd6236676a57b49
 cd "$WS/src"
 
 # Livox SDK2 (native C++ SDK dependency)
-[ -d Livox-SDK2 ] || git clone https://github.com/Livox-SDK/Livox-SDK2.git
+[ -d Livox-SDK2/.git ] || git clone https://github.com/Livox-SDK/Livox-SDK2.git
 cd Livox-SDK2
 git checkout 68ae1e1dc77f61f03c95d7c2809831e198d0aedd
 cd "$WS/src"
@@ -100,17 +102,23 @@ sudo ldconfig
 # Livox ROS Driver 2
 cd "$WS/src/livox_ros_driver2"
 cp package_ROS2.xml package.xml
+set +u
 source /opt/ros/humble/setup.bash
+set -u
 ./build.sh humble
 
 # FAST-LIO2
 cd "$WS"
+set +u
 source install/setup.bash
+set -u
 colcon build --packages-select fast_lio
 
 # Hospital world ROS 2 package
 cd ~/aws-robomaker-hospital-world
+set +u
 source /opt/ros/humble/setup.bash
+set -u
 colcon build
 
 # PX4 SITL (builds the vehicle + Gazebo Classic plugins)
