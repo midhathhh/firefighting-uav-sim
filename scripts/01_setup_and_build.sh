@@ -41,6 +41,7 @@ sudo DEBIAN_FRONTEND=noninteractive apt install -y ros-humble-ros-base gazebo li
 # ------------------------------------------------------------
 sudo apt update
 sudo apt install -y git cmake build-essential python3-pip
+sudo pip3 install kconfiglib jinja2 jsonschema pyros-genmsg packaging toml empy==3.3.4
 
 sudo apt install -y \
   python3-colcon-common-extensions \
