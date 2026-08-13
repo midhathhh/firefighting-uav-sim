@@ -9,6 +9,32 @@ set -euo pipefail
 WS=~/firefighting-uav-sim
 export DEBIAN_FRONTEND=noninteractive
 export TZ=Asia/Karachi
+# ------------------------------------------------------------
+# Preseed tzdata so it NEVER prompts under sudo (env-passthrough
+# from export is not reliable once sudo is involved, since sudo
+# strips env vars by default unless env_reset is off)
+# ------------------------------------------------------------
+sudo ln -fs /usr/share/zoneinfo/Asia/Karachi /etc/localtime
+echo "tzdata tzdata/Areas select Asia" | sudo debconf-set-selections
+echo "tzdata tzdata/Zones/Asia select Karachi" | sudo debconf-set-selections
+sudo DEBIAN_FRONTEND=noninteractive apt install -y tzdata
+# ------------------------------------------------------------
+# Add OSRF Gazebo apt repository + key (missing on a fresh machine)
+# ------------------------------------------------------------
+sudo DEBIAN_FRONTEND=noninteractive apt install -y wget
+sudo wget https://packages.osrfoundation.org/gazebo.gpg -O /usr/share/keyrings/pkgs-osrf-archive-keyring.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/pkgs-osrf-archive-keyring.gpg] http://packages.osrfoundation.org/gazebo/ubuntu-stable $(lsb_release -cs 2>/dev/null || echo jammy) main" | sudo tee /etc/apt/sources.list.d/gazebo-stable.list > /dev/null
+# ------------------------------------------------------------
+# Add ROS 2 apt repository + key (missing on a fresh machine)
+# ------------------------------------------------------------
+sudo DEBIAN_FRONTEND=noninteractive apt install -y curl gnupg lsb-release
+sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+sudo apt update
+# ------------------------------------------------------------
+# Install ROS 2 base + Gazebo Classic (never installed by this script previously)
+# ------------------------------------------------------------
+sudo DEBIAN_FRONTEND=noninteractive apt install -y ros-humble-ros-base gazebo libgazebo-dev
 
 # ------------------------------------------------------------
 # 1. System prerequisites
