@@ -6,7 +6,7 @@ set -euo pipefail
 # WS = your cloned repo (contains patches/, setup_notes/, src/)
 # ============================================================
 
-WS=~/firefighting-uav-sim
+WS="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 export DEBIAN_FRONTEND=noninteractive
 export TZ=Asia/Karachi
 # ------------------------------------------------------------
