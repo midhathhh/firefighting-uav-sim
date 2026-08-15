@@ -51,7 +51,15 @@ sudo apt install -y \
   ros-humble-velodyne-simulator \
   ros-humble-pcl-ros \
   ros-humble-pcl-conversions \
-  mesa-utils
+  mesa-utils \
+  libopencv-dev \
+  libgstreamer1.0-dev \
+  libgstreamer-plugins-base1.0-dev \
+  libgstreamer-plugins-good1.0-dev \
+  gstreamer1.0-plugins-base \
+  gstreamer1.0-plugins-good \
+  gstreamer1.0-plugins-bad \
+  gstreamer1.0-libav
 
 gazebo --version || true   # expect 11.10.2 or later (exits non-zero even on success)
 
