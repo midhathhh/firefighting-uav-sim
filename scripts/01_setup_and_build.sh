@@ -53,6 +53,7 @@ sudo apt install -y \
   ros-humble-pcl-conversions \
   mesa-utils \
   libopencv-dev \
+    ros-humble-rviz2 \
   libgstreamer1.0-dev \
   libgstreamer-plugins-base1.0-dev \
   libgstreamer-plugins-good1.0-dev \
