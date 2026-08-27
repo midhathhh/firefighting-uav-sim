@@ -22,13 +22,13 @@ fi
 
 echo "=== Setting environment ==="
 export GAZEBO_MODEL_PATH=$HOME/aws-robomaker-hospital-world/models:$HOME/aws-robomaker-hospital-world/fuel_models:$HOME/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models
-export GAZEBO_PLUGIN_PATH=$HOME/PX4-Autopilot/build/px4_sitl_default/build_gazebo-classic
+export GAZEBO_PLUGIN_PATH=$HOME/PX4-Autopilot/build/px4_sitl_default/build_gazebo-classic:/opt/ros/humble/lib
 export PX4_SITL_WORLD=$HOME/aws-robomaker-hospital-world/worlds/hospital.world
 export PX4_SIM_MODEL=gazebo-classic_iris_rplidar
 
 echo "=== Starting Gazebo server ==="
 cd $HOME/aws-robomaker-hospital-world
-gzserver worlds/hospital.world > /tmp/gzserver_launch.log 2>&1 &
+gzserver -s libgazebo_ros_init.so -s libgazebo_ros_factory.so worlds/hospital.world > /tmp/gzserver_launch.log 2>&1 &
 
 echo "=== Waiting for world to initialize ==="
 for i in $(seq 1 60); do
